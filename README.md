@@ -1,11 +1,10 @@
 # WebShell Detection Dataset
 
 > [!IMPORTANT]
-> **December 2026 · This repository is no longer maintained.** The dataset remains available for reproducing earlier research.
+> **December 2026 · This repository is no longer maintained.** 
 
-## Why I’m retiring this benchmark
 
-I consider the entire collection of web shells outdated for evaluating frontier LLMs. I expect models such as Astra to detect nearly every malicious sample here. This is a qualitative assessment. The repository contains no formal evaluation of Astra.
+I consider the entire collection of web shells outdated for evaluating frontier LLMs. I expect models such as Astra to detect nearly every malicious sample here. 
 
 **Can the same models catch new AI-generated web shell variants while keeping false positives low on legitimate code?** A high score on this collection of public samples tells us little about that.
 
